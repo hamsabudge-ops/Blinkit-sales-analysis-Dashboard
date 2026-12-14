@@ -14,3 +14,6 @@ The dashboard helps identify high-performing product categories, understand sale
 
 #Conclusion
 This project demonstrates practical skills in data cleaning, data transformation, data visualization, and business intelligence using Power BI. It provides meaningful insights into Blinkit's sales performance and outlet operations.
+
+#Data used
+- <a href ="https://github.com/hamsabudge-ops/Blinkit-sales-analysis-Dashboard/blob/main/BlinkIT%20Grocery%20Data.xlsx">Dataset</a>
