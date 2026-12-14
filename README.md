@@ -17,3 +17,6 @@ This project demonstrates practical skills in data cleaning, data transformation
 
 #Data used
 - <a href ="https://github.com/hamsabudge-ops/Blinkit-sales-analysis-Dashboard/blob/main/BlinkIT%20Grocery%20Data.xlsx">Dataset</a>
+
+#dashboard interaction
+<a href="https://github.com/hamsabudge-ops/Blinkit-sales-analysis-Dashboard/blob/main/blinkit%20ds.png"><view Dashboard</a>
